@@ -95,8 +95,8 @@ a property of the customer rather than the category, which the test would start 
 ### Repeat customers are worth having
 
 They are 3% of the base and 5.5% of the goods value, about R$260 each against R$138 for a
-one-off customer. Not because they spend more per order, R$122.46 on a first order against
-R$123.52 on a later one, but because they order more often.
+one-off customer. Not because they spend more per order, R$123.17 of goods on a first order against
+R$122.89 on a later one, but because they order more often.
 
 ## The journey as it runs today
 
