@@ -110,7 +110,7 @@ be re-fixed on the four weeks before launch and written into the pre-registratio
 | Repeat within 30 days of delivery | 1.85% |
 | Repeat within 7 days of delivery | 1.51% |
 | Second order placed before the first parcel arrived | 1.32% |
-| Goods value of a second order | R$123.52 average, against R$122.46 on a first order |
+| Goods value of a second order | R$122.89 average, against R$123.17 on a first order |
 
 **Guardrails**, because a message that lifts repeat orders while annoying customers is not a win:
 
