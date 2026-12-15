@@ -32,9 +32,9 @@ On the 73,374 customers who had a full 90 days after delivery:
 | 90 | 2.39% |
 
 Two thirds of the 90-day total has already happened by day 7. Each later fortnight adds about a
-tenth of a point. A message at day 25 to 30, which is what I proposed before measuring this way,
-arrives after most of the returning has already happened. Day 7 with a window to day 10 is where
-the curve is steepest and still steep enough to be worth testing.
+tenth of a point. Day 7 with a window to day 10 is where the curve is steepest and still steep
+enough to be worth testing. The **day 25 to 30 timing is withdrawn**: measured from delivery it
+arrives after most of the returning has already happened.
 
 ### More than a third of repeat customers never wait for the parcel
 

@@ -1,5 +1,15 @@
 # Why only 3 in 100 customers come back
 
+> **What this replaces.** The first version of this pack measured the repeat window from the
+> order date and proposed a message at day 25 to 30. Those figures are withdrawn. What this pack
+> says instead:
+>
+> - The repeat window runs from **first delivery**, not first order: median **18 days**, was 29.
+> - 90-day repeat rate **2.39%** on **73,374** eligible customers, was 2.27% on 75,701.
+> - The recommendation is a nudge at **day 7** after delivery, in a window of day 5 to 10. The
+>   earlier **day 25 to 30 proposal is withdrawn**.
+> - **Seven** user stories, not six.
+
 ## Executive summary
 
 3.00% of the 93,350 customers in this dataset placed a second delivered order. 2,801 people
@@ -111,9 +121,9 @@ is the part I had wrong in the first version of this analysis.
 1. **One second-purchase nudge at day 7 after delivery, in a window of day 5 to 10**, in the
    three categories that already produce repeat buyers, with a control group and the 90-day
    repeat rate as the measure. Day 7 is where the curve is steepest and it arrives before the
-   customer's decision rather than after it. A message at day 25 to 30, which is what I proposed
-   before I measured from the delivery date, would arrive after most of the returning has
-   already happened.
+   customer's decision rather than after it. The day 25 to 30 timing I proposed in the first
+   version is withdrawn: measured from the delivery date it arrives after most of the returning
+   has already happened.
 2. **A second-item prompt at checkout**, aimed at the 37.2% who order again before the first
    parcel arrives. That behaviour is not a retention win to be nudged later, it is a basket
    decision happening now, and it needs its own test rather than the same message.
